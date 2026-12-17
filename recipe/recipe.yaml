@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.3"
+  version: "2.1.0"
 
 recipe:
   name: human_readable
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/h/human_readable/human_readable-${{ version }}.tar.gz
-  sha256: 3f811fd56ee8669572cb2ec9f852b53ee0700748e53c3695731ffd9ab4fc524b
+  sha256: 5cf9bd572aae903a4d64438be256177ee1ecc62f050af97f7ce2f5fa0d24d75d
 
 build:
   number: 0
